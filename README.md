@@ -144,8 +144,7 @@ $ \text{Gross Margin Percentage} = \frac{\text{gross income}}{\text{total revenu
 
 ## Code
 
-For the rest of the code, check the [Walmart Sales SQL Queries.sql](https://github.com/bhoomikamittal8/SalesAnalysis_SQL/blob/main/Walmart%20Sales%20SQL%20Queries.sql) file
-
+For the rest of the code, check the [Walmart Sales SQL Queries.sql]() file
 ```sql
 -- Create database
 CREATE DATABASE IF NOT EXISTS walmartSales;
